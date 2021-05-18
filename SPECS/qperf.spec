@@ -1,7 +1,7 @@
 Name:           qperf
 Summary:        Measure socket and RDMA performance
 Version:        0.4.11
-Release:        1%{?dist}
+Release:        2%{?dist}
 License:        GPLv2 or BSD
 Group:          Networking/Diagnostic
 Source:         https://github.com/linux-rdma/%{name}/archive/v%{version}.tar.gz
@@ -34,6 +34,10 @@ make DESTDIR=%{buildroot} install
 %_mandir/man1/qperf.1*
 
 %changelog
+* Wed Apr 07 2021 Honggang Li <honli@redhat.com> - 0.4.11-2
+- Add qperf for s390x
+- Resolves: bz1933283
+
 * Thu Jul 19 2018 Jarod Wilson <jarod@redhat.com> - 0.4.11-1
 - Update to upstream v0.4.11 release
 
